@@ -22,7 +22,6 @@ This project contains a Jupyter notebook (`Main.ipynb`) for Python experimentati
 
 ## Files
 - `Main.ipynb`: Main notebook (clean structure, no execution errors).
-- `TODO.md`: Task completion tracker.
 - `README.md`: This file.
 
 ## Troubleshooting
